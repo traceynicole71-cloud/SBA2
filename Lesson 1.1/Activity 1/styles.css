@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+  padding: 10px 20px;
+}
+
+.site-header {
+  background: #333;
+  color: #fff;
+  padding: 10px 20px;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+}
+
+.content {
+  padding: 20px;
+}
+
+#section1 {
+  padding-left: 30px;
+}
+
+#section2 {
+  padding-left: 30px;
+}
+
+@media (max-width: 600px) {
+  .main-nav ul {
+    flex-direction: column;
+  }
+}
